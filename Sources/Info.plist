@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>Диагностика</string>
+    <key>CFBundleName</key>
+    <string>iPhoneDiagnostic</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>UILaunchScreen</key>
+    <dict/>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+    <key>NSCameraUsageDescription</key>
+    <string>Доступ к камерам нужен для теста всех объективов устройства.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Доступ к микрофонам нужен для теста нижнего, верхнего и заднего микрофонов.</string>
+    <key>NSMotionUsageDescription</key>
+    <string>Доступ к датчикам движения нужен для теста гироскопа и акселерометра.</string>
+    <key>NSFaceIDUsageDescription</key>
+    <string>Проверка работоспособности Face ID.</string>
+</dict>
+</plist>

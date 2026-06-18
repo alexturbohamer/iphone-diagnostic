@@ -1,0 +1,32 @@
+name: iPhoneDiagnostic
+options:
+  bundleIdPrefix: com.diag
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+
+targets:
+  iPhoneDiagnostic:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.diag.iPhoneDiagnostic
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Sources/Info.plist
+        SWIFT_VERSION: "5.0"
+        # DEVELOPMENT_TEAM: XXXXXXXXXX   # ← подставь свой Team ID или выбери в Xcode
+        CODE_SIGN_STYLE: Automatic
+
+schemes:
+  iPhoneDiagnostic:
+    build:
+      targets:
+        iPhoneDiagnostic: all
+    run:
+      config: Release
